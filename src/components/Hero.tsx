@@ -1,17 +1,21 @@
 import { ChevronDown } from "lucide-react";
 import { motion } from "framer-motion";
-import heroBg from "@/assets/hero-bg.png";
+import heroBg from "@/assets/excavadora-barriola-eucaliptos.webp";
 import logo from "@/assets/logo-barriola-new.png";
 
 const Hero = () => {
   return (
     <section id="inicio" className="relative h-screen flex items-center justify-center overflow-hidden">
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{
-          backgroundImage: `url(${heroBg})`,
-          filter: "grayscale(100%)"
-        }} />
+      <img
+        src={heroBg}
+        alt="Excavadora de Barriola Constructora trabajando entre eucaliptos en Gualeguay, Entre Ríos"
+        width={1600}
+        height={900}
+        fetchPriority="high"
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+        style={{ filter: "grayscale(100%)" }}
+      />
 
       <div className="absolute inset-0 bg-surface-dark/80" />
 
@@ -35,6 +39,7 @@ const Hero = () => {
           transition={{ duration: 0.6, delay: 0.5 }}
           className="text-4xl md:text-6xl lg:text-7xl font-black tracking-tight text-surface-dark-foreground mb-4"
         >
+          <span className="sr-only">Barriola Constructora en Gualeguay, Entre Ríos: obras viales, hidráulicas y movimiento de suelos. </span>
           CONSTRUIMOS
           <motion.span
             initial={{ opacity: 0, x: -20 }}

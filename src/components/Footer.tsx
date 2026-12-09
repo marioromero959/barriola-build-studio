@@ -29,7 +29,7 @@ const Footer = () => {
         </a>
 
         <p className="text-cement text-xs">
-          © 2024 Barriola Constructora. Todos los derechos reservados.
+          © {new Date().getFullYear()} Barriola Constructora. Todos los derechos reservados.
         </p>
 
         <p className="text-cement/70 text-xs -mt-3">

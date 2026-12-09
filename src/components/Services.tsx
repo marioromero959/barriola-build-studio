@@ -1,6 +1,12 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
+import vial from "@/assets/pavimento-hormigon-encofrado.webp";
+import agro from "@/assets/obra-costera-excavadora.webp";
+import industrial from "@/assets/retroexcavadora-obra-urbana.webp";
+import ganadero from "@/assets/excavadora-barriola-margen-rio.webp";
+import hidraulico from "@/assets/excavadora-hyundai-rio.webp";
+import suelos from "@/assets/excavadora-barriola-eucaliptos.webp";
 
 const services = [
   {
@@ -10,7 +16,7 @@ const services = [
       "Construcción y mantenimiento de caminos, cordones cuneta, badenes y pavimentación urbana y rural.",
     fullDescription:
       "Ejecutamos obras viales de alta calidad, incluyendo construcción y mantenimiento de caminos rurales y urbanos, cordones cuneta, badenes y pavimentación. Nuestro equipo tiene amplia experiencia en obras de infraestructura vial que cumplen con los más altos estándares de calidad y durabilidad.",
-    gallery: ["/placeholder.svg"],
+    gallery: [vial],
   },
   {
     title: "Agropecuario",
@@ -19,7 +25,7 @@ const services = [
       "Diseño y ejecución de sistematización de campos para optimizar el drenaje y la producción agropecuaria.",
     fullDescription:
       "Diseñamos y ejecutamos proyectos de sistematización de campos para optimizar el drenaje, prevenir inundaciones y maximizar la producción agropecuaria. Nuestro equipo de ingeniería trabaja con relevamientos topográficos precisos para desarrollar soluciones a medida que mejoran la productividad de cada campo.",
-    gallery: ["/placeholder.svg"],
+    gallery: [agro],
   },
   {
     title: "Industrial",
@@ -28,7 +34,7 @@ const services = [
       "Desarrollo de infraestructura para parques industriales, plantas y establecimientos productivos.",
     fullDescription:
       "Realizamos obras de infraestructura industrial incluyendo movimiento de suelos, nivelación, pavimentación y construcción de accesos para parques industriales y establecimientos productivos. Garantizamos calidad y cumplimiento de plazos en cada proyecto.",
-    gallery: ["/placeholder.svg"],
+    gallery: [industrial],
   },
   {
     title: "Ganadero",
@@ -37,7 +43,7 @@ const services = [
       "Construcción de feed-lots, corrales, accesos y sistematización de campos para actividad ganadera.",
     fullDescription:
       "Ejecutamos proyectos de infraestructura ganadera que incluyen construcción de feed-lots, corrales, accesos, aguadas y sistematización de campos orientada a optimizar la actividad ganadera. Trabajamos con criterio técnico para maximizar la productividad del establecimiento.",
-    gallery: ["/placeholder.svg"],
+    gallery: [ganadero],
   },
   {
     title: "Hidráulico",
@@ -46,14 +52,16 @@ const services = [
       "Venta, transporte y colocación de alcantarillas de hormigón para obras hidráulicas y viales.",
     fullDescription:
       "Proveemos soluciones completas en obras hidráulicas: alcantarillas, canales, desagües y sistemas de drenaje. Nuestras obras cumplen con todas las normativas vigentes y garantizamos una ejecución correcta que asegura durabilidad y funcionalidad.",
-    gallery: ["/placeholder.svg"],
+    gallery: [hidraulico],
   },
   {
-    title: "",
-    subtitle: "",
-    description: "",
-    fullDescription: "",
-    gallery: ["/placeholder.svg"],
+    title: "Movimiento de suelos",
+    subtitle: "Movimiento de Suelos y Sistematización",
+    description:
+      "Excavaciones, terraplenes, nivelación y sistematización de tierras para loteos, obras urbanas y rurales.",
+    fullDescription:
+      "Realizamos movimiento de suelos a gran escala con maquinaria propia: excavaciones, terraplenes, nivelación, desmonte y sistematización de tierras para loteos, desarrollos urbanos, obras viales y establecimientos rurales en Gualeguay y toda la provincia de Entre Ríos.",
+    gallery: [suelos],
   },
 ];
 
@@ -112,7 +120,7 @@ const Services = () => {
                 {s.gallery[0] !== "/placeholder.svg" ? (
                   <img
                     src={s.gallery[0]}
-                    alt={s.title}
+                    alt={`${s.subtitle} - Barriola Constructora, Gualeguay, Entre Ríos`}
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                     loading="lazy"
                   />
@@ -176,7 +184,7 @@ const Services = () => {
                 {service.gallery[0] !== "/placeholder.svg" ? (
                   <img
                     src={service.gallery[slideIndex]}
-                    alt={`${service.title} - ${slideIndex + 1}`}
+                    alt={`${service.subtitle} - Barriola Constructora, Gualeguay, Entre Ríos`}
                     className="w-full aspect-video object-cover"
                   />
                 ) : (

@@ -2,6 +2,7 @@ import { useState } from "react";
 import { MapPin, Phone, Mail, Clock, Loader2, CheckCircle } from "lucide-react";
 import { motion } from "framer-motion";
 import { toast } from "sonner";
+import { trackEvent } from "@/lib/analytics";
 
 const API_URL = import.meta.env.VITE_API_URL ?? "http://localhost:3000/api";
 
@@ -36,6 +37,7 @@ const Contact = () => {
 
       if (res.ok) {
         setSent(true);
+        trackEvent("generate_lead", { method: "formulario_contacto" });
         setForm({ nombre: "", email: "", localidad: "", mensaje: "", sitio: "" });
         toast.success("¡Mensaje enviado con éxito!");
       } else {
