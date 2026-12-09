@@ -1,6 +1,6 @@
 import { Instagram } from "lucide-react";
 import { motion } from "framer-motion";
-import logo from "@/assets/logo-barriola-new.png";
+import logo from "@/assets/avatar-barriola.png";
 
 const PERFIL = "https://www.instagram.com/barriolaconstructora/";
 const MENSAJE = "https://ig.me/m/barriolaconstructora";
@@ -8,6 +8,7 @@ const MENSAJE = "https://ig.me/m/barriolaconstructora";
 const stats = [
   { valor: "344", etiqueta: "publicaciones" },
   { valor: "1.937", etiqueta: "seguidores" },
+  { valor: "586", etiqueta: "seguidos" },
 ];
 
 const InstagramFeed = () => {
@@ -52,7 +53,7 @@ const InstagramFeed = () => {
                 width={88}
                 height={88}
                 loading="lazy"
-                className="block h-[4.75rem] w-[4.75rem] sm:h-[5.5rem] sm:w-[5.5rem] rounded-full border-[3px] border-black bg-[#111] object-contain"
+                className="block h-[4.75rem] w-[4.75rem] sm:h-[5.5rem] sm:w-[5.5rem] rounded-full border-[3px] border-black bg-[#1a1a1a] object-cover"
               />
             </div>
             <div className="min-w-0 flex-1">
@@ -69,10 +70,21 @@ const InstagramFeed = () => {
           </div>
 
           <div className="mb-4 text-sm leading-snug">
-            <p className="font-semibold mb-1">Constructora</p>
+            <p className="font-semibold mb-1">Empresa de construcción</p>
             <p className="text-white/90">
-              Obras viales, hidráulicas y movimiento de suelos con maquinaria propia. Gualeguay, Entre Ríos.
+              Contacto: 3444468203
+              <br />
+              Obras Viales
+              <br />
+              Obras Hidráulicas
+              <br />
+              Obras Civiles
+              <br />
+              Movimiento de Suelos
+              <br />
+              Fabrica de tubos de hormigón premoldeado
             </p>
+            <p className="mt-1 text-white/55">Av. de la Soberania 315, Gualeguay, Entre Rios 2840</p>
           </div>
 
           <div className="flex gap-2">
