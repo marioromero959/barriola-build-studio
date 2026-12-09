@@ -1,5 +1,5 @@
 // Google Analytics 4. Se activa solo si VITE_GA_ID (ej. G-XXXXXXXXXX) está definido en el build.
-const GA_ID = import.meta.env.VITE_GA_ID as string | undefined;
+const GA_ID = (import.meta.env.VITE_GA_ID as string | undefined) || "G-7GB2C56TQP";
 
 type GtagArgs = unknown[];
 declare global {
