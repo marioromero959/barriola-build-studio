@@ -1,35 +1,14 @@
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import project1 from "@/assets/project-1.avif";
-import project2 from "@/assets/project-2.jpg";
 import project3 from "@/assets/project-3.jpg";
 import project4 from "@/assets/project-4.jpeg";
 import project5 from "@/assets/project-5.jpg";
-import project6 from "@/assets/project-6.jpeg";
-import detail1 from "@/assets/detail-1.png";
-import detail2 from "@/assets/detail-2.png";
 import detail3 from "@/assets/detail-3.png";
 import detail4 from "@/assets/detail-4.png";
 import detail5 from "@/assets/detail-5.png";
 
 const projects = [
-  {
-    img: project1,
-    title: "Feed-Lot - Las Flores",
-    location: "Las Flores",
-    gallery: [project1, detail1],
-    description:
-      "Trabajo de hormigonado para refuerzo estructural en obra civil. Se realizaron tareas de encofrado, armado de hierro y vertido de hormigón elaborado, garantizando la resistencia y durabilidad requeridas por el proyecto. Control de calidad en cada etapa del proceso.",
-  },
-  {
-    img: project2,
-    title: "Parque Industrial Gualeguay",
-    location: "Gualeguay",
-    gallery: [project2, detail2],
-    description:
-      "Construcción de muros laterales de contención con maquinaria pesada. El proyecto incluyó excavación, compactación del terreno y levantamiento de muros de hormigón armado para estabilización del suelo en zona ribereña.",
-  },
   {
     img: project3,
     title: "Plan Habitat Gualeguay",
@@ -53,14 +32,6 @@ const projects = [
     gallery: [project5, detail5],
     description:
       "Excavación profunda controlada con retroexcavadora para obras de gran envergadura. Trabajos realizados con máximo control de seguridad y precisión en terrenos complejos junto al río.",
-  },
-  {
-    img: project6,
-    title: "Pavimento de Hº 50 cuadras",
-    location: "Gualeguay",
-    gallery: [project6],
-    description:
-      "Desarrollo de obra residencial integral en Gualeguaychú, Entre Ríos. Proyecto que abarca desde los cimientos hasta la terminación, con enfoque en calidad constructiva y cumplimiento de plazos.",
   },
 ];
 
