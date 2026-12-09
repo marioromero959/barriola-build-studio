@@ -53,7 +53,7 @@ const Projects = () => {
   const project = selected !== null ? projects[selected] : null;
 
   return (
-    <section id="proyectos" className="py-24 bg-background">
+    <section id="proyectos" className="pt-0 pb-24 bg-background">
       <div className="container mx-auto px-4">
         <motion.p
           initial={{ opacity: 0, y: 10 }}
